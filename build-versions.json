@@ -2,56 +2,56 @@
   "images": {
     "bark": {
       "upstream": "https://github.com/Finb/bark-server.git",
-      "upstream_sha": "640deaa151ddf79193202927b35ca2f14f65ee1d",
+      "upstream_sha": "a365aa9ddc9362495efffb3db4358b7c12beb963",
       "dockerfile_sha": "d6595c4bb3ce611ee18a2e951684970bcb046373a3855ca4173f9766b17da3bf",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-10-12T03:24:49Z",
+      "built_at": "2026-11-09T03:48:01Z",
       "image": "zouyq/bark"
     },
     "blocky": {
       "upstream": "https://github.com/0xERR0R/blocky.git",
-      "upstream_sha": "501edc07a373f949452097655619f77df4e1fcb6",
+      "upstream_sha": "bade47d0e4381035c592499a45adb21beab61a5f",
       "dockerfile_sha": "887b08e28bfc372db3a129217b32a5cf81b5ee79f71da9fe3cab288643551223",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:32:24Z",
+      "built_at": "2026-11-09T03:50:57Z",
       "image": "zouyq/blocky"
     },
     "caddy": {
       "upstream": "https://github.com/caddyserver/caddy.git",
-      "upstream_sha": "1a870400e684156f240f8db6e225c980b4357a80",
+      "upstream_sha": "9ea3108377d2abec102866808133c40ac9582162",
       "dockerfile_sha": "17bfb1b8b85e8bfc2fa6da5d4fbd6bd53fe6a9d5a1b51d9d36dea3f256bb2df0",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:48:11Z",
+      "built_at": "2026-11-09T03:54:31Z",
       "image": "zouyq/caddy"
     },
     "coredns": {
       "upstream": "https://github.com/coredns/coredns.git",
-      "upstream_sha": "094782f25c8080e507ad91f708f322d13abfdf9f",
+      "upstream_sha": "603b99c1880fd95d5ff7f72aa3e5c18812314abb",
       "dockerfile_sha": "54c11aa516a65298a377eb28e84c773e34069b45b61e4c28c1a5352f2f7d6a66",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:52:04Z",
+      "built_at": "2026-11-09T04:09:07Z",
       "image": "zouyq/coredns"
     },
     "derper": {
       "upstream": "https://github.com/tailscale/tailscale.git",
-      "upstream_sha": "49aa9c859c4d193b5ecd5f4ccda7b65979837fd8",
+      "upstream_sha": "62d055f4c38b610d63a8cee7fa4a7e65b01564eb",
       "dockerfile_sha": "bbe9eb5d3a9b20cdb08ef9d1fe8ef93e43fca7cdbb56ded81140dfd00259c5ba",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:30:53Z",
+      "built_at": "2026-11-09T03:47:28Z",
       "image": "zouyq/derper"
     },
     "dnsserver": {
       "upstream": "https://github.com/TechnitiumSoftware/DnsServer.git",
-      "upstream_sha": "0dd592aad21eced4221a9a46204cb1a299972ca0",
+      "upstream_sha": "c11fec68b7d64b728d74028b754c94f2ef9b36b1",
       "dockerfile_sha": "c20fbae8702d0afde9a17ef2cbbf31832b5172a15eb4a2f6fd9de13997237549",
       "platforms": "linux/amd64",
       "status": "success",
-      "built_at": "2026-10-19T02:25:02Z",
+      "built_at": "2026-11-09T03:42:03Z",
       "image": "zouyq/dnsserver"
     },
     "frps": {
@@ -65,11 +65,11 @@
     },
     "headscale": {
       "upstream": "https://github.com/juanfont/headscale.git",
-      "upstream_sha": "7721d8c29978b65b68269bb58391fcd25a8c1085",
+      "upstream_sha": "48416ce0894ef7bef0ef9c064609b4aa76a0d9b6",
       "dockerfile_sha": "14a56d4280fa90c2a060d903df2f873898298b9931a96cc8bdec365f980e321c",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:53:21Z",
+      "built_at": "2026-11-09T04:10:51Z",
       "image": "zouyq/headscale"
     },
     "helloworld": {
@@ -101,11 +101,11 @@
     },
     "netbird-dashboard": {
       "upstream": "https://github.com/netbirdio/dashboard.git",
-      "upstream_sha": "a0dfcef86b13a72c162bcb3812e7e3cbca96939f",
+      "upstream_sha": "35283742702a249815569b2214a72342cdcd19e0",
       "dockerfile_sha": "d667d5973330923ddd75d8e2f17ad862e2f78b35e23acfa394fddda046541dfe",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:41:10Z",
+      "built_at": "2026-11-09T04:04:36Z",
       "image": "zouyq/netbird-dashboard"
     },
     "netbird-mgmt": {
@@ -119,20 +119,20 @@
     },
     "netbird-signal": {
       "upstream": "https://github.com/netbirdio/netbird.git",
-      "upstream_sha": "d23f6315f9ca6ae4ab894029c72af0dae58aad5f",
+      "upstream_sha": "0270bfa8641eb4cbac3813ffe74a57fb8be813a0",
       "dockerfile_sha": "16a3f598767ac30bbdeb66c41368b02287a27f5096f178674cc8760d8ae94ea8",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:31:28Z",
+      "built_at": "2026-11-09T03:50:24Z",
       "image": "zouyq/netbird-signal"
     },
     "netbird": {
       "upstream": "https://github.com/netbirdio/netbird.git",
-      "upstream_sha": "d23f6315f9ca6ae4ab894029c72af0dae58aad5f",
+      "upstream_sha": "0270bfa8641eb4cbac3813ffe74a57fb8be813a0",
       "dockerfile_sha": "5957f61c299adb99b4ba2822eaf12ba6d8017fe39fe8a359b7a0a1497568c426",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:40:54Z",
+      "built_at": "2026-11-09T03:54:04Z",
       "image": "zouyq/netbird"
     },
     "new-api": {
@@ -173,29 +173,29 @@
     },
     "rustdesk-server": {
       "upstream": "https://github.com/rustdesk/rustdesk-server.git",
-      "upstream_sha": "873230e35a8805de7fd057e7eb763c46f7a174ef",
+      "upstream_sha": "680b60395ecf99a76f74a1d934e453bb6e5e0aa2",
       "dockerfile_sha": "f5bb235c9a560e8ded2d01a96b19f13fb8ff3cfc531b9c445d940ef92879d403",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-10-12T04:56:25Z",
+      "built_at": "2026-11-09T05:05:32Z",
       "image": "zouyq/rustdesk-server"
     },
     "smartdns": {
       "upstream": "https://github.com/pymumu/smartdns.git",
-      "upstream_sha": "78f8bf9c3070e8dd22fde39fed60cc2dce2a896b",
+      "upstream_sha": "65832a19c248f8a0f8714304d819e1da408b3835",
       "dockerfile_sha": "8d27805e0b2188ab3f6b6dbd16c4bc93937f82bde436c2b3df3b81bf5e9b8dc4",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T03:28:56Z",
+      "built_at": "2026-11-09T03:44:20Z",
       "image": "zouyq/smartdns"
     },
     "tailscale": {
       "upstream": "https://github.com/tailscale/tailscale.git",
-      "upstream_sha": "49aa9c859c4d193b5ecd5f4ccda7b65979837fd8",
+      "upstream_sha": "62d055f4c38b610d63a8cee7fa4a7e65b01564eb",
       "dockerfile_sha": "999a1d95ecc46b70e4ec9f778a8b1e8ab8f3f8c9b4f63a0c4a6f4890e58532a6",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-11-02T04:01:06Z",
+      "built_at": "2026-11-09T04:09:35Z",
       "image": "zouyq/tailscale"
     },
     "vlmcsd": {
@@ -227,15 +227,183 @@
     },
     "frpc": {
       "upstream": "https://github.com/fatedier/frp.git",
-      "upstream_sha": "93b52799bb7e6dad7ae1152c8b593eefcc17d595",
+      "upstream_sha": "d42812ae0eb68dddff3d75d58645ab545c543147",
       "dockerfile_sha": "733399e20ab3cb7a611fa0049905b047ebe3792a47c962e59a94f1fb0872f8b4",
       "platforms": "linux/amd64,linux/arm64",
       "status": "success",
-      "built_at": "2026-10-26T02:31:04Z",
+      "built_at": "2026-11-09T03:54:15Z",
       "image": "zouyq/frpc"
     }
   },
   "history": [
+    {
+      "name": "rustdesk-server",
+      "image": "zouyq/rustdesk-server",
+      "upstream": "https://github.com/rustdesk/rustdesk-server.git",
+      "upstream_sha": "680b60395ecf99a76f74a1d934e453bb6e5e0aa2",
+      "dockerfile_sha": "f5bb235c9a560e8ded2d01a96b19f13fb8ff3cfc531b9c445d940ef92879d403",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T05:05:32Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "headscale",
+      "image": "zouyq/headscale",
+      "upstream": "https://github.com/juanfont/headscale.git",
+      "upstream_sha": "48416ce0894ef7bef0ef9c064609b4aa76a0d9b6",
+      "dockerfile_sha": "14a56d4280fa90c2a060d903df2f873898298b9931a96cc8bdec365f980e321c",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T04:10:51Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "tailscale",
+      "image": "zouyq/tailscale",
+      "upstream": "https://github.com/tailscale/tailscale.git",
+      "upstream_sha": "62d055f4c38b610d63a8cee7fa4a7e65b01564eb",
+      "dockerfile_sha": "999a1d95ecc46b70e4ec9f778a8b1e8ab8f3f8c9b4f63a0c4a6f4890e58532a6",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T04:09:35Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "coredns",
+      "image": "zouyq/coredns",
+      "upstream": "https://github.com/coredns/coredns.git",
+      "upstream_sha": "603b99c1880fd95d5ff7f72aa3e5c18812314abb",
+      "dockerfile_sha": "54c11aa516a65298a377eb28e84c773e34069b45b61e4c28c1a5352f2f7d6a66",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T04:09:07Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "netbird-dashboard",
+      "image": "zouyq/netbird-dashboard",
+      "upstream": "https://github.com/netbirdio/dashboard.git",
+      "upstream_sha": "35283742702a249815569b2214a72342cdcd19e0",
+      "dockerfile_sha": "d667d5973330923ddd75d8e2f17ad862e2f78b35e23acfa394fddda046541dfe",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T04:04:36Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "caddy",
+      "image": "zouyq/caddy",
+      "upstream": "https://github.com/caddyserver/caddy.git",
+      "upstream_sha": "9ea3108377d2abec102866808133c40ac9582162",
+      "dockerfile_sha": "17bfb1b8b85e8bfc2fa6da5d4fbd6bd53fe6a9d5a1b51d9d36dea3f256bb2df0",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:54:31Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "frpc",
+      "image": "zouyq/frpc",
+      "upstream": "https://github.com/fatedier/frp.git",
+      "upstream_sha": "d42812ae0eb68dddff3d75d58645ab545c543147",
+      "dockerfile_sha": "733399e20ab3cb7a611fa0049905b047ebe3792a47c962e59a94f1fb0872f8b4",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:54:15Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "netbird",
+      "image": "zouyq/netbird",
+      "upstream": "https://github.com/netbirdio/netbird.git",
+      "upstream_sha": "0270bfa8641eb4cbac3813ffe74a57fb8be813a0",
+      "dockerfile_sha": "5957f61c299adb99b4ba2822eaf12ba6d8017fe39fe8a359b7a0a1497568c426",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:54:04Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "blocky",
+      "image": "zouyq/blocky",
+      "upstream": "https://github.com/0xERR0R/blocky.git",
+      "upstream_sha": "bade47d0e4381035c592499a45adb21beab61a5f",
+      "dockerfile_sha": "887b08e28bfc372db3a129217b32a5cf81b5ee79f71da9fe3cab288643551223",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:50:57Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "netbird-signal",
+      "image": "zouyq/netbird-signal",
+      "upstream": "https://github.com/netbirdio/netbird.git",
+      "upstream_sha": "0270bfa8641eb4cbac3813ffe74a57fb8be813a0",
+      "dockerfile_sha": "16a3f598767ac30bbdeb66c41368b02287a27f5096f178674cc8760d8ae94ea8",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:50:24Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "bark",
+      "image": "zouyq/bark",
+      "upstream": "https://github.com/Finb/bark-server.git",
+      "upstream_sha": "a365aa9ddc9362495efffb3db4358b7c12beb963",
+      "dockerfile_sha": "d6595c4bb3ce611ee18a2e951684970bcb046373a3855ca4173f9766b17da3bf",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:48:01Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "derper",
+      "image": "zouyq/derper",
+      "upstream": "https://github.com/tailscale/tailscale.git",
+      "upstream_sha": "62d055f4c38b610d63a8cee7fa4a7e65b01564eb",
+      "dockerfile_sha": "bbe9eb5d3a9b20cdb08ef9d1fe8ef93e43fca7cdbb56ded81140dfd00259c5ba",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:47:28Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "smartdns",
+      "image": "zouyq/smartdns",
+      "upstream": "https://github.com/pymumu/smartdns.git",
+      "upstream_sha": "65832a19c248f8a0f8714304d819e1da408b3835",
+      "dockerfile_sha": "8d27805e0b2188ab3f6b6dbd16c4bc93937f82bde436c2b3df3b81bf5e9b8dc4",
+      "platforms": "linux/amd64,linux/arm64",
+      "status": "success",
+      "built_at": "2026-11-09T03:44:20Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
+    {
+      "name": "dnsserver",
+      "image": "zouyq/dnsserver",
+      "upstream": "https://github.com/TechnitiumSoftware/DnsServer.git",
+      "upstream_sha": "c11fec68b7d64b728d74028b754c94f2ef9b36b1",
+      "dockerfile_sha": "c20fbae8702d0afde9a17ef2cbbf31832b5172a15eb4a2f6fd9de13997237549",
+      "platforms": "linux/amd64",
+      "status": "success",
+      "built_at": "2026-11-09T03:42:03Z",
+      "run_url": "https://github.com/zouyq/docker-repo/actions/runs/42557634922",
+      "error": ""
+    },
     {
       "name": "tailscale",
       "image": "zouyq/tailscale",
