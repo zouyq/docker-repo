@@ -4,35 +4,35 @@
 
 规则：若上游仓库 commit（或无上游时的 Dockerfile 内容）与上次成功构建一致，则跳过本次构建。
 
-最近更新：2026-11-09 09:40:46 UTC
+最近更新：2026-11-16 04:15:59 UTC
 
 ## 当前状态
 
 | 镜像 | 上游 | 上游 Commit | 上次构建 (UTC) | 状态 |
 |------|------|-------------|----------------|------|
 | `bark` | Finb/bark-server | [`a365aa9ddc`](https://github.com/Finb/bark-server/commit/a365aa9ddc9362495efffb3db4358b7c12beb963) | 2026-11-09T03:48:01Z | success |
-| `blocky` | 0xERR0R/blocky | [`bade47d0e4`](https://github.com/0xERR0R/blocky/commit/bade47d0e4381035c592499a45adb21beab61a5f) | 2026-11-09T03:50:57Z | success |
-| `caddy` | caddyserver/caddy | [`9ea3108377`](https://github.com/caddyserver/caddy/commit/9ea3108377d2abec102866808133c40ac9582162) | 2026-11-09T03:54:31Z | success |
-| `coredns` | coredns/coredns | [`603b99c188`](https://github.com/coredns/coredns/commit/603b99c1880fd95d5ff7f72aa3e5c18812314abb) | 2026-11-09T04:09:07Z | success |
-| `derper` | tailscale/tailscale | [`62d055f4c3`](https://github.com/tailscale/tailscale/commit/62d055f4c38b610d63a8cee7fa4a7e65b01564eb) | 2026-11-09T03:47:28Z | success |
+| `blocky` | 0xERR0R/blocky | [`90c0b68736`](https://github.com/0xERR0R/blocky/commit/90c0b687365e76875d79cbe326ed4a139689173a) | 2026-11-16T03:57:16Z | success |
+| `caddy` | caddyserver/caddy | [`7ce9f08237`](https://github.com/caddyserver/caddy/commit/7ce9f0823762109fc67911f95f6af1a697345ab7) | 2026-11-16T04:11:26Z | success |
+| `coredns` | coredns/coredns | [`7d96e41e23`](https://github.com/coredns/coredns/commit/7d96e41e23b264d0fa4ff4e4d7e80c52cef09e12) | 2026-11-16T04:13:21Z | success |
+| `derper` | tailscale/tailscale | [`6e16dac9e9`](https://github.com/tailscale/tailscale/commit/6e16dac9e9beec391730423198b3115eb3422efe) | 2026-11-16T03:55:49Z | success |
 | `dnsserver` | TechnitiumSoftware/DnsServer | [`c11fec68b7`](https://github.com/TechnitiumSoftware/DnsServer/commit/c11fec68b7d64b728d74028b754c94f2ef9b36b1) | 2026-11-09T03:42:03Z | success |
-| `frpc` | fatedier/frp | [`d42812ae0e`](https://github.com/fatedier/frp/commit/d42812ae0eb68dddff3d75d58645ab545c543147) | 2026-11-09T03:54:15Z | success |
-| `frps` | fatedier/frp | [`93b52799bb`](https://github.com/fatedier/frp/commit/93b52799bb7e6dad7ae1152c8b593eefcc17d595) | 2026-11-02T03:43:19Z | success |
-| `headscale` | juanfont/headscale | [`48416ce089`](https://github.com/juanfont/headscale/commit/48416ce0894ef7bef0ef9c064609b4aa76a0d9b6) | 2026-11-09T04:10:51Z | success |
+| `frpc` | fatedier/frp | [`a2c975efb5`](https://github.com/fatedier/frp/commit/a2c975efb5e55102068065d61cfc17ffe34e939d) | 2026-11-16T04:07:54Z | success |
+| `frps` | fatedier/frp | [`a2c975efb5`](https://github.com/fatedier/frp/commit/a2c975efb5e55102068065d61cfc17ffe34e939d) | 2026-11-16T04:00:13Z | success |
+| `headscale` | juanfont/headscale | [`520eb6f9c7`](https://github.com/juanfont/headscale/commit/520eb6f9c7f90bad7a5358ea818267edf4d0b4de) | 2026-11-16T04:13:19Z | success |
 | `helloworld` | - | - | 2026-09-17T10:09:41Z | success |
 | `lrzsz` | - | - | 2026-09-17T10:11:41Z | success |
 | `mosdns` | IrineSistiana/mosdns | [`9cfb7ce985`](https://github.com/IrineSistiana/mosdns/commit/9cfb7ce985599c087cb7ccfb1531d0c0f4021242) | 2026-09-17T10:18:16Z | success |
-| `netbird` | netbirdio/netbird | [`0270bfa864`](https://github.com/netbirdio/netbird/commit/0270bfa8641eb4cbac3813ffe74a57fb8be813a0) | 2026-11-09T03:54:04Z | success |
-| `netbird-dashboard` | netbirdio/dashboard | [`3528374270`](https://github.com/netbirdio/dashboard/commit/35283742702a249815569b2214a72342cdcd19e0) | 2026-11-09T04:04:36Z | success |
+| `netbird` | netbirdio/netbird | [`0695595cdd`](https://github.com/netbirdio/netbird/commit/0695595cdd5131e7158e75dee086dddab1da0150) | 2026-11-16T04:09:07Z | success |
+| `netbird-dashboard` | netbirdio/dashboard | [`3dea54602f`](https://github.com/netbirdio/dashboard/commit/3dea54602fa3e919d28b5a004be05f6c6303ed09) | 2026-11-16T04:03:47Z | success |
 | `netbird-mgmt` | netbirdio/netbird | [`300b669501`](https://github.com/netbirdio/netbird/commit/300b6695012158bdede367738a0389a25d83cf04) | 2026-09-17T10:42:56Z | success |
-| `netbird-signal` | netbirdio/netbird | [`0270bfa864`](https://github.com/netbirdio/netbird/commit/0270bfa8641eb4cbac3813ffe74a57fb8be813a0) | 2026-11-09T03:50:24Z | success |
+| `netbird-signal` | netbirdio/netbird | [`0695595cdd`](https://github.com/netbirdio/netbird/commit/0695595cdd5131e7158e75dee086dddab1da0150) | 2026-11-16T03:59:46Z | success |
 | `new-api` | zyqfork/new-api | [`c71eefbcd1`](https://github.com/zyqfork/new-api/commit/c71eefbcd194ea3caca8476e399ae580b275470c) | 2026-10-05T03:18:09Z | success |
 | `one-api` | songquanpeng/one-api | [`8df4a2670b`](https://github.com/songquanpeng/one-api/commit/8df4a2670b98266bd287c698243fff327d9748cf) | 2026-09-17T10:12:33Z | success |
 | `rathole` | rapiz1/rathole | [`a292f7ed54`](https://github.com/rapiz1/rathole/commit/a292f7ed5402f840415fc6a53827da2f34337856) | 2026-09-17T10:54:35Z | success |
 | `rustdesk-api-server` | kingmo888/rustdesk-api-server | [`71c6f290d1`](https://github.com/kingmo888/rustdesk-api-server/commit/71c6f290d1d8a662513c01a8de6134238ecf3ba9) | 2026-09-17T10:11:41Z | success |
 | `rustdesk-server` | rustdesk/rustdesk-server | [`680b60395e`](https://github.com/rustdesk/rustdesk-server/commit/680b60395ecf99a76f74a1d934e453bb6e5e0aa2) | 2026-11-09T05:05:32Z | success |
-| `smartdns` | pymumu/smartdns | [`65832a19c2`](https://github.com/pymumu/smartdns/commit/65832a19c248f8a0f8714304d819e1da408b3835) | 2026-11-09T03:44:20Z | success |
-| `tailscale` | tailscale/tailscale | [`62d055f4c3`](https://github.com/tailscale/tailscale/commit/62d055f4c38b610d63a8cee7fa4a7e65b01564eb) | 2026-11-09T04:09:35Z | success |
+| `smartdns` | pymumu/smartdns | [`c4a30fb48b`](https://github.com/pymumu/smartdns/commit/c4a30fb48b6d968f3a5ce3dd6b649a50132f1b64) | 2026-11-16T03:52:27Z | success |
+| `tailscale` | tailscale/tailscale | [`6e16dac9e9`](https://github.com/tailscale/tailscale/commit/6e16dac9e9beec391730423198b3115eb3422efe) | 2026-11-16T04:15:44Z | success |
 | `vlmcsd` | Wind4/vlmcsd | [`70e03572b2`](https://github.com/Wind4/vlmcsd/commit/70e03572b254688b8c3557f898e7ebd765d29ae1) | 2026-09-17T10:14:20Z | success |
 | `wolfi` | - | - | 2026-09-17T10:09:38Z | success |
 | `zerotier` | zerotier/ZeroTierOne | [`899352e384`](https://github.com/zerotier/ZeroTierOne/commit/899352e38405968516bb12a770f0ac02f6058fa8) | 2026-09-17T10:30:51Z | success |
@@ -41,6 +41,18 @@
 
 | 构建时间 (UTC) | 镜像 | 拉取地址 | 上游 Commit | 平台 | 状态 | Workflow |
 |----------------|------|----------|-------------|------|------|----------|
+| 2026-11-16T04:15:44Z | `tailscale` | `zouyq/tailscale` | [`6e16dac9e9`](https://github.com/tailscale/tailscale/commit/6e16dac9e9beec391730423198b3115eb3422efe) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:13:21Z | `coredns` | `zouyq/coredns` | [`7d96e41e23`](https://github.com/coredns/coredns/commit/7d96e41e23b264d0fa4ff4e4d7e80c52cef09e12) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:13:19Z | `headscale` | `zouyq/headscale` | [`520eb6f9c7`](https://github.com/juanfont/headscale/commit/520eb6f9c7f90bad7a5358ea818267edf4d0b4de) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:11:26Z | `caddy` | `zouyq/caddy` | [`7ce9f08237`](https://github.com/caddyserver/caddy/commit/7ce9f0823762109fc67911f95f6af1a697345ab7) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:09:07Z | `netbird` | `zouyq/netbird` | [`0695595cdd`](https://github.com/netbirdio/netbird/commit/0695595cdd5131e7158e75dee086dddab1da0150) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:07:54Z | `frpc` | `zouyq/frpc` | [`a2c975efb5`](https://github.com/fatedier/frp/commit/a2c975efb5e55102068065d61cfc17ffe34e939d) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:03:47Z | `netbird-dashboard` | `zouyq/netbird-dashboard` | [`3dea54602f`](https://github.com/netbirdio/dashboard/commit/3dea54602fa3e919d28b5a004be05f6c6303ed09) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T04:00:13Z | `frps` | `zouyq/frps` | [`a2c975efb5`](https://github.com/fatedier/frp/commit/a2c975efb5e55102068065d61cfc17ffe34e939d) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T03:59:46Z | `netbird-signal` | `zouyq/netbird-signal` | [`0695595cdd`](https://github.com/netbirdio/netbird/commit/0695595cdd5131e7158e75dee086dddab1da0150) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T03:57:16Z | `blocky` | `zouyq/blocky` | [`90c0b68736`](https://github.com/0xERR0R/blocky/commit/90c0b687365e76875d79cbe326ed4a139689173a) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T03:55:49Z | `derper` | `zouyq/derper` | [`6e16dac9e9`](https://github.com/tailscale/tailscale/commit/6e16dac9e9beec391730423198b3115eb3422efe) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
+| 2026-11-16T03:52:27Z | `smartdns` | `zouyq/smartdns` | [`c4a30fb48b`](https://github.com/pymumu/smartdns/commit/c4a30fb48b6d968f3a5ce3dd6b649a50132f1b64) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/43800321641) |
 | 2026-11-09T05:05:32Z | `rustdesk-server` | `zouyq/rustdesk-server` | [`680b60395e`](https://github.com/rustdesk/rustdesk-server/commit/680b60395ecf99a76f74a1d934e453bb6e5e0aa2) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/42557634922) |
 | 2026-11-09T04:10:51Z | `headscale` | `zouyq/headscale` | [`48416ce089`](https://github.com/juanfont/headscale/commit/48416ce0894ef7bef0ef9c064609b4aa76a0d9b6) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/42557634922) |
 | 2026-11-09T04:09:35Z | `tailscale` | `zouyq/tailscale` | [`62d055f4c3`](https://github.com/tailscale/tailscale/commit/62d055f4c38b610d63a8cee7fa4a7e65b01564eb) | linux/amd64,linux/arm64 | success | [运行](https://github.com/zouyq/docker-repo/actions/runs/42557634922) |
